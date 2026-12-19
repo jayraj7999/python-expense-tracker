@@ -1,3 +1,6 @@
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/d4e1c865-3762-4e29-aa7d-394d52b1d7ca" />
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/313cf161-5ced-4337-ac3f-72b18793f31a" />
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/d67333dd-0774-4f7e-abff-bf80c798f591" />
 # Personal Expense Tracker
 
 A Python-based command-line application for managing personal income and expenses.
